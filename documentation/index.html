@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <title>aidoc</title>
+    
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+     
+    <link rel="shortcut icon" href="assets/images/aidoc/favicon.png"> 
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&amp;display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome JS-->
+    <script defer src="assets/fontawesome/js/all.min.js"></script>
+    
+    <!-- Plugins CSS -->
+    <link rel="stylesheet" href="../../../../cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.2/styles/atom-one-dark.min.css">
+
+    <!-- Theme CSS -->  
+    <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+</head> 
+
+<body class="docs-page">    
+    <header class="header fixed-top">	    
+        <div class="branding docs-branding">
+            <div class="container-fluid position-relative py-2">
+                <div class="docs-logo-wrapper">
+					<button id="docs-sidebar-toggler" class="docs-sidebar-toggler docs-sidebar-visible mr-2 d-xl-none" type="button">
+	                    <span></span>
+	                    <span></span>
+	                    <span></span>
+	                </button>
+	                <div class="site-logo"><a class="navbar-brand" href="index.html"><img class="logo-icon mr-2" src="assets/images/aidoc/default_logo.png" alt="logo"></a></div>    
+                </div>
+	            
+            </div><!--//container-->
+        </div><!--//branding-->
+    </header><!--//header-->
+    
+    <div class="docs-wrapper">
+	    <div id="docs-sidebar" class="docs-sidebar">
+		      <nav id="docs-nav" class="docs-nav navbar">
+			    <ul class="section-items list-unstyled nav flex-column pb-3">
+				    <li class="nav-item section-title"><a class="nav-link scrollto active" href="#section-1"><span class="theme-icon-holder mr-2"><i class="fas fa-map-signs"></i></span>Introduction</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-1">Requirements</a></li>
+				    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-2"><span class="theme-icon-holder mr-2"><i class="fas fa-arrow-down"></i></span>Installation</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-1">Step 1</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-2">Step 2</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-3">Step 3</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-4">Step 4</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-5">Step 5</a></li>
+				    
+				    
+				    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-3"><span class="theme-icon-holder mr-2"><i class="fas fa-tachometer-alt"></i></span>Dashboard</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-3-1">Admin Dashboard</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-3-2">User Dashboard</a></li>
+				    
+				    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-4"><span class="theme-icon-holder mr-2"><i class="fas fa-cogs"></i></span>Templates</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-4-1">Overview</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-4-2">Add a custom template</a></li>
+				    
+				    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-5"><span class="theme-icon-holder mr-2"><i class="fas fa-money"></i></span>Packages</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-5-1">Add a plan</a></li>
+				    
+				    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-6"><span class="theme-icon-holder mr-2"><i class="fas fa-money"></i></span>Top up</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-6-1">Add a top up plan</a></li>
+                    
+                  <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-7"><span class="theme-icon-holder mr-2"><i class="far fa-file-alt"></i></span>Pages</a></li>
+				    
+				    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-8"><span class="theme-icon-holder mr-2"><i class="fas fa-cogs"></i></span>Settings</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-1">Payment settings</a></li>
+				    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-2">Payment option settings</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-3">Subscriptions settings</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-4">Email templates</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-5">Item prefix settings</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-6">Default currency</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-7">Date and time format settings</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-8">Google Analytics Settings</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-9">Google Font Settings</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-10">Default language</a></li>
+                  
+               <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-9"><span class="theme-icon-holder mr-2"><i class="fas fa-question"></i></span>Contact Us</a></li>
+                
+                <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-10"><span class="theme-icon-holder mr-2"><i class="far fa-heart"></i></span>Thank You</a></li>
+			    </ul>
+
+	      </nav><!--//docs-nav-->
+	    </div><!--//docs-sidebar-->
+	    <div class="docs-content">
+		    <div class="container">
+			    <article class="docs-article" id="section-1">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Introduction</h1>
+	      <section class="docs-intro">
+						    
+                            
+                            <ul class="item-details">
+                            <li><strong class="mr-1">Item Name</strong> - aidoc</li>
+						    <li><strong class="mr-1">Created</strong> - 2023-06-08</li>
+						    <li><strong class="mr-1">Updated</strong> - 2025-05-16</li>
+							<li><strong class="mr-1">Version</strong> - 2.1</li>
+							<li><strong class="mr-1">By</strong> - <a href="https://mybizcms.com/" target="_blank">MyBizCMS</a></li>
+                            <li><strong class="mr-1">Email</strong> - <a href="mailto:info@mybizcms.com">info@mybizcms.com</a></li>
+                            </ul>
+                            <p>Thank you for purchasing our script. If you have any questions that are beyond the scope of this help file, please feel free to email via my user page contact from <a href="https://help.mybizcms.com/contact-us/" target="_blank">here</a>. Thanks so much!</p>
+                            
+						</section><!--//docs-intro-->
+					
+				    </header>
+				    <section class="docs-section" id="item-1-1">
+						<h2 class="section-heading">Requirements</h2>
+						<p>You will need the following requirements.</p>
+						<ul>
+						    <li><strong class="mr-1">PHP >= 7.2.5</strong></li>
+						    <li><strong class="mr-1">MySQL >= 5.6</strong></li>
+                            <li><strong class="mr-1">Fileinfo PHP extension</strong></li>
+                            <li><strong class="mr-1">JSON PHP Extension</strong></li>
+                            <li><strong class="mr-1">Mbstring PHP Extension</strong></li>
+                            <li><strong class="mr-1">OpenSSL PHP Extension</strong></li>
+                            <li><strong class="mr-1">PDO PHP Extension</strong></li>
+                            <li><strong class="mr-1">XML PHP Extension</strong></li>
+						</ul>
+					</section>	
+              </article>
+			    
+			    <article class="docs-article" id="section-2">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Installation</h1>
+			      <section class="docs-intro">
+						    <p>Following all steps for installation</p>
+						</section><!--//docs-intro-->				<h5>
+					<strong>Configure database connection</strong>
+				</h5>
+				<p>
+					You need to have previously setup database from the cPanel.
+				</p>
+				<p>
+					Here is a good tutorial&nbsp;<a href="https://www.namecheap.com/support/knowledgebase/article.aspx/9363/2180/how-to-create-and-maintain-mysql-databases-in-cpanel" target="_blank">how to setup MySQL database in cPanel</a>&nbsp;if you are
+					not familiar with this.
+				</p>
+				<ol>
+					<li>Login to cPanel by accessing www.yourdomain.com/cpanel and navigate go
+					MySQL Databases.
+					</li>
+					<li>Create database first.
+					</li>
+					<li>Create user and setup your password.
+					</li>
+					<li>Add the user to database by selecting the database and the username.
+					</li>
+				</ol>
+				<p>
+					Make sure you have checked All privileged when adding the user to database.
+				</p>
+				<hr>
+				
+					<strong>Install</strong>
+		<p>Upload the files to your hosting folder and navigate to your base url <font style="color: red">https://yourdomain.com/app/install</font>.</p>
+				    </header>
+				    
+				     <section class="docs-section" id="item-2-1">
+				     	<p>Requirements</p>
+				     	<p>Make sure all the system requirements are met in order to proceed with installation. </p>
+                        <p><img src="assets/images/aidoc/install_1.png" border="0" class="img-fluid"></p>
+                     </section><!--//section-->
+				    
+				     <section class="docs-section" id="item-2-2">
+				     	<p>Database Setup</p>
+				     	<p>Populate the fields according to your database and Click "Install & Proceed to Company Profile".</p>
+						<p>If any erros found while connecting you will be notified otherwise you will proceed to complete your profile </p>
+                        <p><img src="assets/images/aidoc/install_2.png" border="0" class="img-fluid"></p>
+                     </section><!--//section-->
+				    
+				     <section class="docs-section" id="item-2-3">
+				     	<p>Company Profile</p>
+				     	<p>Fill all the required details and then "Save & Proceed to your Profile" </p>
+						<p><font color="red">The currecy you select will be the base currency. It is important to be sure about your choice.</font> Default currency can be changed later but will affect the values of your items, which means you will need to update the items value too</p>
+                        <p><img src="assets/images/aidoc/install_3.png" border="0" class="img-fluid"></p>
+                     </section><!--//section-->
+				    
+				     <section class="docs-section" id="item-2-4">
+				     	<p>Your Profile</p>
+				     	<p>Fill out every field and "Complete Installation".</p>
+                        <p><img src="assets/images/aidoc/install_4.png" border="0" class="img-fluid"></p>
+                     </section><!--//section-->
+				    
+				     <section class="docs-section" id="item-2-5">
+				     	<p>Complete</p>
+				     	<p><b>Congratulations</b></p>
+				     	<p>After successful installation you need to:<br/>
+						<font color="red">Login using the your email and password used during installation</font></p>
+						<p>That's it.</p>
+                        <p><img src="assets/images/aidoc/install_5.png" border="0" class="img-fluid"></p>
+                     </section><!--//section-->
+					
+			    </article><!--//docs-article-->
+			    
+			    
+			    <article class="docs-article" id="section-3">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Dashboard</h1>
+			      <section class="docs-intro">
+						    <h4>Super Admin Dashboard</h4>
+						</section><!--//docs-intro-->
+				    </header>
+				     <section class="docs-section" id="item-3-1">
+				     <p>Below are the features you will find:</p>
+						<ul>
+                         <li>Broken down subscriptions</li>
+                         <li>Latest 5 subscriptions</li>
+                         <li>Subscriptions line graphs</li>
+                         <li>Percentage increase or decrease of subscriptions</li>
+                         <li>Number of companies and users registered</li>
+                        </ul>
+                      <p><img src="assets/images/aidoc/sa_dashboard.png" border="0" class="img-fluid"></p>  
+					</section><!--//section-->
+					
+					<section class="docs-section" id="item-3-2">
+						<h2 class="section-heading">User dashboard</h2>
+						<p>You have unlimited data to view</p>
+                        <p><img src="assets/images/aidoc/dashboard.png" border="0" class="img-fluid"></p>  
+					</section><!--//section-->
+					
+					
+			    </article><!--//docs-article-->
+
+				<article class="docs-article" id="section-4">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Templates</h1>
+			      <section class="docs-intro">
+						    <h4>Overview</h4>
+						</section><!--//docs-intro-->
+				    </header>
+				     <section class="docs-section" id="item-4-1">
+				     <p>There are 2 types of templates:</p>
+						<ul>
+                         <li>Custom templates - Admin can add new templates to the app.</li>
+                         <li>Built-in templates - Templates that come with the app.</li>
+                        </ul>
+                      <p><img src="assets/images/aidoc/templates.png" border="0" class="img-fluid"></p>  
+					</section><!--//section-->
+					
+					<section class="docs-section" id="item-4-2">
+						<h2 class="section-heading">Add a custom template</h2>
+						<p>You can add your own OpenAi template with ease.</p>
+						<p>Fill below fields:</p>
+						<ul>
+							<li>Title - Name of the template</li>
+							<li>Fontawesome icon - Read here on how to get an icon script.</li>
+							<li>Description</li>
+							<li>Field name - Used when generating prompt. E.g "Enter your content"</li>
+							<li>Field description - To guide user the text to input. E.g "e.g. VR is an innovative device that can allow you to be part of virtual world"</li>
+							<li>Field type - The field can either be textbox or textarea.</li>
+							<li>Prompt - Phrase used by OpenAi API for request. E.g "Translate:\n {enter_your_content}"</li>
+                        </ul>
+						<p>
+							To use <code>Field name</code> in the prompt use the exact name but it must be:
+							<ul>
+								<li>all in lower case</li>
+								<li>spaces replaced by underscores (<code>_</code>)</li>
+								<li>in between {<code>Field name</code>}</li>
+							</ul>
+						</p>
+						<p>To create a new line in prompt use <code>\n</code></p>
+                        <p><img src="assets/images/aidoc/custom_template.png" border="0" class="img-fluid"></p>  
+					</section><!--//section-->
+					
+					
+			    </article><!--//docs-article-->
+
+				<article class="docs-article" id="section-5">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Packages</h1>
+			      <section class="docs-intro">
+						    <h4>Overview</h4>
+						</section><!--//docs-intro-->
+				    </header>					
+					<section class="docs-section" id="item-5-1">
+						<h2 class="section-heading">Add a plan</h2>
+						<p>You can set:</p>
+						<ul>
+							<li>Model</li>
+								<li>Package name</li>
+								<li>ackage duration</li>
+								<li>ackage duration type</li>
+								<li>Number of words - Words limit in the package</li>
+								<li>Package duration</li>
+								<li>Maximum result length - Maximum number of words per request</li>
+								<li>Accept words topup - Allows subscriber to topup incase they have exhausted their words in package</li>
+								<li>Templates - Leave blank to include all templates</li>
+								<li>Languages - Leave blank to include all l;anguages</li>
+								<li>Package cost</li>
+                        </ul>
+                        <p><img src="assets/images/aidoc/add_package.png" border="0" class="img-fluid"></p>  
+					</section><!--//section-->
+					
+					
+			    </article><!--//docs-article-->
+
+				<article class="docs-article" id="section-6">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Top up plans</h1>
+			      <section class="docs-intro">
+						    <h4>Overview</h4>
+						</section><!--//docs-intro-->
+				    </header>
+					<section class="docs-section" id="item-6-1">
+						<h2 class="section-heading">Add a top up plan</h2>
+						<p>You can add top up plans</p>
+						<p>You can set:</p>
+						<ul>
+							<li>Number of words</li>
+							<li>Topup cost</li>
+                        </ul>
+                        <p><img src="assets/images/aidoc/add_topup_plan.png" border="0" class="img-fluid"></p>  
+					</section><!--//section-->
+					
+					
+			    </article><!--//docs-article-->
+                                
+                <article class="docs-article" id="section-7">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Pages</h1>
+			      <section class="docs-intro">
+						    <p>From this page, you can manage dynamic pages. Only published pages will be available</p>
+                            <ul>
+                            <li><strong>Show in footer</strong> - if <code>"Yes"</code> page will display in footer of every page.</li>
+                            </ul>
+                            <p><img src="assets/images/aidoc/sa_pages.png" border="0" class="img-fluid"></p>
+                            
+						</section><!--//docs-intro-->
+				    </header>
+				     
+				</article><!--//docs-article--> 
+			    
+			    <article class="docs-article" id="section-8">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Settings</h1>
+			      <section class="docs-intro">
+						    <p>From the settings tab, you manage all settings.</p>
+						</section><!--//docs-intro-->
+				    </header>
+
+					<section class="docs-section" id="item-8-1">
+						<h2 class="section-heading">Payment settings</h2>
+                        <p>You can as well accept online payments through the given gateways. You will need to update with your keys and the status of the gateways from Sandbox to Live.</p>
+                            <ul>
+							    <li>PayPal Pro</li>
+							    <li>PayPal Standard</li>
+							    <li>2Checkout</li>
+							    <li>Authorize.Net</li>
+							    <li>PayTM</li>
+							    <li>Stripe</li>
+							    <li>PAYU Money</li>
+							    <li>Paystack</li>
+							    <li>SSLCOMMERZ</li>
+							    <li>Voguepay</li>
+							    <li>Cashfree</li>
+							    <li>Esewa</li>
+							    <li>Instamojo</li>
+							    <li>Razorpay</li>
+							    <li>Flutterwave</li>
+							    <li>ToyyibPay</li>
+							    <li>AamarPay</li>
+							    <li>Nagad</li>
+							    <li>Hyperpay</li>
+							</ul>
+                         <p><img src="assets/images/aidoc/sa_payment_settings.png" border="0" class="img-fluid"></p> 
+					</section><!--//section-->
+					
+					<section class="docs-section" id="item-8-2">
+						<h2 class="section-heading">Payment option settings</h2>
+                        <p>You can add offline payment options with instructions to the customer</p>
+                        
+                         <p><img src="assets/images/aidoc/sa_payment_options.png" border="0" class="img-fluid"></p> 
+					</section><!--//section-->
+					
+					<section class="docs-section" id="item-8-3">
+						<h2 class="section-heading">Subscriptions settings</h2>
+                        <p>You can "Approve subscription automatically". That is, you won't be approving subscriptions manually.</p>
+                        <p>You can set the "Minimum payment acceptable" - The lowest amount any subscription can cost. If set at $1.00 and subscriber selects a package option costing less than $1.00, the total charge will automatically be increased to $1.00</p>
+                        
+                         <p><img src="assets/images/aidoc/sa_subscription_settings.png" border="0" class="img-fluid"></p> 
+					</section><!--//section-->
+					
+					<section class="docs-section" id="item-8-4">
+						<h2 class="section-heading">Email templates</h2>
+                        <p>You can create email templates with multiple variables for:</p>
+                        <ul>
+                        	<li>Forgot/Reset Password Request</li>
+							<li>Password Changed</li>
+							<li>Your User Account Created</li>
+							<li>Welcome Message</li>
+							<li>Subscription Payment Received</li>
+							<li>Subscription Cancelled</li>
+							<li>Subscription Approved</li>
+							<li>Topup Payment Received</li>
+							<li>Topup Cancelled</li>
+							<li>Topup Approved</li>
+                        </ul>
+                        
+                         <p><img src="assets/images/aidoc/sa_email_templates.png" border="0" class="img-fluid"></p>
+					</section><!--//section-->
+					
+					<section class="docs-section" id="item-8-5">
+						<h2 class="section-heading">Item prefix settings</h2>
+                        <p>Set prefixes for the following items:</p>
+                        <ul>
+							<li>Subscription Prefix</li>
+							<li>Top up Prefix</li>
+                        </ul>
+                        
+                         <p><img src="assets/images/aidoc/sa_item_prefixes_settings.png" border="0" class="img-fluid"></p> 
+					</section><!--//section-->
+					
+                    <section class="docs-section" id="item-8-6">
+						<h2 class="section-heading">Default currency</h2>
+						<p>It is advisable NOT to change systems currency when you have started using this app. Default currency is used when clients are making payments. Once you change systems default currency, you will also need to update quotations, orders, invoices, etc to match the value of the new currency</p>
+                        <p><img src="assets/images/aidoc/sa_default_currency_settings.png" border="0" class="img-fluid"></p> 
+					</section><!--//section-->
+                    
+                    <section class="docs-section" id="item-8-7">
+						<h2 class="section-heading">Date and time format settings</h2>
+						<p>On this page you can manage date and time format settings</p>
+                        <p><img src="assets/images/aidoc/sa_datetime_formats_settings.png" border="0" class="img-fluid"></p> 
+					</section><!--//section-->
+					
+					<section class="docs-section" id="item-8-8">
+						<h2 class="section-heading">Google Analytics Settings</h2>
+						<p>To get your tracking ID, follow these steps:</p>
+						<ol>
+						  <li>Log in to your Google Analytics account</li>
+						  <li>On the bottom left-hand side of the page, click <strong>Admin</strong></li>
+						  <li>From the left column titled <strong>Account</strong>, select an account from the dropdown menu</li>
+						  <li>From the middle column titled <strong>Property</strong>, select a property from the dropdown menu</li>
+						  <li>Under the Property column, click <strong>Tracking Info &gt; Tracking Code</strong></li>
+						  <li>Your website’s unique tracking ID is shown at the top of the page under <strong>Tracking ID</strong> and starts with UA</li>
+						</ol>
+
+						<p>Once you’ve identified your tracking ID, you’ll need to get your tracking code snippet <strong>(HIGHLIGHTED)</strong>, which can be found on this page as the Global Site Tag (<code>gtag.js</code>). The <code>gtag.js</code> is the tracking code for this specific property and you’ll need to copy and paste this code to "Google tracking code" field to track on your website.</p>
+						
+                        <p><img src="assets/images/aidoc/google_tracking_code.png" border="0" class="img-fluid"></p>
+						<p>Paste the tracking code snippet as shown below</p>
+                        <p><img src="assets/images/aidoc/sa_google_analytics_settings.png" border="0" class="img-fluid"></p>
+                         
+					</section><!--//section-->
+					
+					<section class="docs-section" id="item-8-9">
+						<h2 class="section-heading">Google Font Settings</h2>
+						<p>You can change the appearance of your website using google fonts as follows:</p>
+						<ol>
+						  <li>Visit the <a href="https://fonts.google.com/" target="_blank">Google fonts</a> official website and the following window will appear</li>
+						<li>Select the category/ font family of your choice</li>
+						<li>Select the google font of your choice(e.g. krub)</li>
+						<li>Copy the link of the selected style from the window that appear on the right side of the screen</li>
+						<li>Copy the CSS rules for font-family</li>
+						</ol>
+                        <p><img src="assets/images/aidoc/google_fonts.png" border="0" class="img-fluid"></p>
+						<p>Then</p>
+						<ol>
+						<li>Paste the link in the Google font link field</li>
+						<li>Paste CSS rules in Google font css rules field</li>
+						</ol>
+                        <p><img src="assets/images/aidoc/sa_font_settings.png" border="0" class="img-fluid"></p>
+                         
+					</section><!--//section-->
+					
+					<section class="docs-section" id="item-8-10">
+						<h2 class="section-heading">Default language</h2>
+						<p>You can change the website to the language of your choice</p>
+						<ol>
+						  <li>Visit the <a href="https://help.mybizcms.com/knowledge-base/how-to-create-your-own-language-pack/" target="_blank">How To Create Your Own Language Pack</a> for more info</li>
+						</ol>
+                        <p><img src="assets/images/aidoc/sa_default_language_settings.png" border="0" class="img-fluid"></p>
+						                         
+					</section><!--//section-->
+                                        
+			    </article><!--//docs-article-->            
+                
+                <article class="docs-article" id="section-9">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Contact Us</h1>
+			      <section class="docs-intro">
+						    <p>Incase you have any enquiry do not hesitate to reach us through <a href="mailto:info@mybizcms.com">info@mybizcms.com</a> or <a href="https://help.mybizcms.com/contact-us/" target="_blank">Contact Us</a>. We will be happy to help you out.</p>
+						</section><!--//docs-intro-->
+				    </header>
+				     
+				</article><!--//docs-article-->
+                 
+			    <article class="docs-article" id="section-10">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Thank You</h1>
+			      <section class="docs-intro">
+						    <p>Once again, thank you so much for purchasing this script. As I said earlier, we will be glad to help you if you have any questions relating to this script.</p>
+                        </section><!--//docs-intro-->
+				    </header>
+				     
+				</article><!--//docs-article-->
+		    </div> 
+	    </div>
+    </div><!--//docs-wrapper-->
+    
+   
+       
+    <!-- Javascript -->          
+    <script src="assets/plugins/jquery-3.4.1.min.js"></script>
+    <script src="assets/plugins/popper.min.js"></script>
+    <script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>  
+    
+    
+    <!-- Page Specific JS -->
+    <script src="../../../../cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.8/highlight.min.js"></script>
+    <script src="assets/js/highlight-custom.js"></script> 
+    <script src="assets/plugins/jquery.scrollTo.min.js"></script>
+    <script src="assets/plugins/lightbox/dist/ekko-lightbox.min.js"></script> 
+    <script src="assets/js/docs.js"></script> 
+
+</body>
+</html> 
+
